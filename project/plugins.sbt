@@ -13,7 +13,7 @@ addSbtPlugin("cchantep" % "sbt-hl-compiler" % "0.11")
 
 addSbtPlugin("com.typesafe" % "sbt-mima-plugin" % "1.2.1")
 
-addSbtPlugin("org.scoverage" % "sbt-scoverage" % "2.4.4")
+addSbtPlugin("org.scoverage" % "sbt-scoverage" % "2.4.5")
 
 addSbtPlugin("com.github.sbt" % "sbt-release" % "1.6.0")
 
